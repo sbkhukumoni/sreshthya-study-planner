@@ -1,0 +1,324 @@
+
+/* GENERAL DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #eee5ff,
+        #ffffff,
+        #fce8f5
+    );
+    color: #292333;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+    background: rgba(255,255,255,0.85);
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 15px #cbb9e9;
+    top: 0;
+    position: sticky;
+    z-index: 2;
+}
+
+header h2 {
+    color: #9273c6;
+    font-family: Pacifico;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav button {
+    border: none;
+    background: #e8dcff;
+    padding: 10px 18px;
+    border-radius: 25px;
+    color: #60478c;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #bda5e9;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* PAGE CONTROL */
+
+.page {
+    display: none;
+    min-height: 85vh;
+    padding: 50px 7%;
+    position: relative;
+    overflow: hidden;
+}
+
+.page.active {
+    display: block;
+}
+
+/* HOME PAGE */
+
+#home {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#home.active {
+    display: flex;
+    z-index: 1;
+}
+
+.intro-card {
+    background: rgba(255,255,255,0.88);
+    padding: 45px 30px;
+    border-radius: 30px;
+    max-width: 750px;
+    width: 100%;
+    box-shadow: 0 10px 35px #d5c3ed;
+    border: 2px solid #eadfff;
+    z-index: 1;
+}
+
+.welcome {
+    color: #a78ad2;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.intro-card h1 {
+    color: #78609f;
+    margin-bottom: 12px;
+}
+
+.my-name {
+    font-family: Pacifico;
+    font-style: italic;
+    color: #000 !important;
+    font-size: clamp(25px, 5vw, 42px);
+}
+
+.details {
+    background: #f5efff;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 25px 0;
+    line-height: 2.5;
+}
+
+.quote {
+    font-family: Pacifico;
+    font-style: italic;
+    font-size: 20px;
+    color: #9876c4;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    background: linear-gradient(90deg, #b99ce9, #e6bde0);
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* MANDALA DECORATION */
+
+.mandala {
+    position: absolute;
+    font-size: 160px;
+    color: #532696;
+    opacity: 0.5;
+    animation: rotate 20s linear infinite;
+}
+
+.bottom {
+    bottom: 0;
+    right: 5%;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h1 {
+    font-family:Pacifico;
+    color: #8062a9;
+    font-size: 40px;
+}
+
+.section-heading p {
+    color: #a58acb;
+    margin-top: 8px;
+}
+
+/* SUBJECT TABLE */
+
+.table-container,
+.study-card {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px #d9c9ec;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #d8c6f5;
+    color: #51416c;
+    padding: 15px;
+    font-family:Pacifico;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #eadff8;
+}
+
+td:nth-child(2) {
+    font-family: Pacifico;
+    font-style: italic;
+    font-size: 19px;
+    font-weight: bold;
+    color: black;
+}
+
+tr:hover {
+    background: #f8f3ff;
+    transition: 0.3s;
+}
+
+/* STUDY PLAN */
+
+.study-card h2 {
+    text-align: center;
+    font-family: Pacifico;
+    color: #8263ae;
+    margin-bottom: 15px;
+}
+
+.time {
+    text-align: center;
+    background: #f0e8ff;
+    padding: 13px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    color: #70568f;
+}
+
+.study-card td {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.holiday {
+    background: #fceafa;
+    color: #9b669b;
+    font-weight: 15px;
+}
+
+.motivation {
+    font-family: Pacifico;
+    text-align: center;
+    color: #9675bf;
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #947ab8;
+    font-family: Pacifico;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 600px) {
+
+    header {
+        justify-content: center;
+    }
+
+    .page {
+        padding: 35px 12px;
+    }
+
+    .intro-card {
+        padding: 30px 15px;
+    }
+
+    .table-container,
+    .study-card {
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 450px;
+    }
+
+    .mandala {
+        font-size: 90px;
+    }
+}
+
+#home{
+    font-family: Pacifico;
+}
+
+button{
+    font-family: Pacifico;
+}
+
+#subjects{
+    font-family: Pacifico;
+}
+
+#study{
+    font-family: Pacifico;
+    
+}
+
